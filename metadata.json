@@ -1,0 +1,6 @@
+{
+  "name": "Berliner Straße 69 Underwriting",
+  "description": "Institutional investment committee deck and underwriting memorandum for a hotel re-development in Leipzig, Germany.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
